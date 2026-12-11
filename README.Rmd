@@ -86,7 +86,7 @@ on unverified evidence abstains to the status quo. This is the inherited
 Independent Oracle Principle firewall -- a grain decision is never minted on a
 fact the upstream producer did not ground.
 
-```{r firewall}
+```{r firewall, message = FALSE}
 library(grainPlan)
 
 set.seed(1L)
