@@ -75,8 +75,8 @@ e
 #> $utility
 #> function (rate, yield) 
 #> price_grain * yield - price_n * rate
-#> <bytecode: 0x56007338f648>
-#> <environment: 0x560076dda188>
+#> <bytecode: 0x5bf90949dd10>
+#> <environment: 0x5bf90866d3e0>
 #> 
 #> attr(,"class")
 #> [1] "n_rate_economics"

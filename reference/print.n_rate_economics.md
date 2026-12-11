@@ -39,8 +39,8 @@ print(n_rate_economics(price_grain = 350, price_n = 1.3))
 #> $utility
 #> function (rate, yield) 
 #> price_grain * yield - price_n * rate
-#> <bytecode: 0x56007338f648>
-#> <environment: 0x560076d7f1a8>
+#> <bytecode: 0x5bf90949dd10>
+#> <environment: 0x5bf90d76c100>
 #> 
 #> attr(,"class")
 #> [1] "n_rate_economics"
